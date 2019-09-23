@@ -8,6 +8,8 @@ ionic generate service services/sobriety-calculation
 
 ionic generate class classes/addiction
 
+ionic generate page gratitude-list
+
 ionic start RecoveryStartsNow blank
 
 ionic serve --devapp
