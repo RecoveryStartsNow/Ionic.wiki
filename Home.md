@@ -10,6 +10,8 @@ ionic generate class classes/addiction
 
 ionic generate page gratitude-list
 
+ionic generate component components/privacy-page
+
 ionic start RecoveryStartsNow blank
 
 ionic serve --devapp
