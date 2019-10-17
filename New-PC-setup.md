@@ -4,12 +4,14 @@
 1. Install plugins
    1. atom-ide-ui
    1. bottom-dock
+   1. todo-manager
    1. https://atom.io/packages/atom-terminal
    1. https://atom.io/packages/atom-typescript
    1. File-Icons (by file-icons)
    1. Pigments (by abe33)
    1. Minimap (by atom-minimap)
    1. Atom Beautify (ctrl-alt-b)
+   1. Atom Tabs Exposé (alt-shift-e)
    1. Atom Tabs Exposé (alt-shift-e)
    1. https://atom.io/packages/ide-typescript ? maybe
 1. Install Git https://gitforwindows.org
