@@ -1,4 +1,6 @@
-1. Install atom https://atom.io/
+1. Install Python from microsoft store
+1. Install node-gyp `npm install -g node-gyp`
+1. atom https://atom.io/
 1. Install plugins
    1. atom-ide-ui
    1. bottom-dock
