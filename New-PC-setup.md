@@ -25,3 +25,14 @@ or
 or
 
 `npm install -g cordova ionic`
+
+
+
+** Other software
+Foxit Reader (for PDFs) https://www.foxitsoftware.com/ Alternative https://www.gonitro.com/pdf-reader
+VLC media player
+Chrome
+Firefox
+Google drive file system
+Private internet Access
+
