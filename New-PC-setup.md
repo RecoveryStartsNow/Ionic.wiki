@@ -14,6 +14,8 @@ If having problems try
 
 deleting node_modules then `npm install` 
 
+or
+
 `cd appdirectory`
 
 `npm uninstall @angular/cli`
