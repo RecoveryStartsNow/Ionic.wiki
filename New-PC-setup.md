@@ -7,10 +7,12 @@
 1. Install Node https://nodejs.org/en/
 1. Install Ionic
 `npm install -g ionic`
-
-
+1. Install node_modules
+`npm install` 
 
 If having problems try
+
+deleting node_modules then `npm install` 
 
 `cd appdirectory`
 
