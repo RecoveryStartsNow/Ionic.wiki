@@ -3,8 +3,7 @@
 1. atom https://atom.io/
 1. Install plugins
    1. atom-ide-ui
-   1. bottom-dock
-   1. todo-manager
+   1. todo-show
    1. https://atom.io/packages/atom-terminal
    1. https://atom.io/packages/atom-typescript
    1. File-Icons (by file-icons)
