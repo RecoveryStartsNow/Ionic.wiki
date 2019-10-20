@@ -17,6 +17,10 @@
 1. Install Node https://nodejs.org/en/
 1. Install Ionic
 `npm install -g ionic`
+1. Install JDK8 https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html you need to sign into oracle to do this
+1. Install Gradle https://gradle.org/install/
+1. Install Android SDK by installing Android Studio https://developer.android.com/studio
+   1. Open Android Studio and create a new project
 1. Install node_modules
 `npm install` 
 
