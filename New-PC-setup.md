@@ -21,6 +21,11 @@
 1. Install Gradle https://gradle.org/install/
 1. Install Android SDK by installing Android Studio https://developer.android.com/studio
    1. Open Android Studio and create a new project
+   1. Accept the SDK license agreements at cmd prompt
+`C:\Users\mjeck\AppData\Local\Android\Sdk\tools\bin`
+`sdkmanager --licenses`
+   1. Alternatively accept the SDK license agreements using the Android Studio SDK Manager.
+
 1. Install node_modules
 `npm install` 
 
