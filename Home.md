@@ -16,13 +16,16 @@ ionic start RecoveryStartsNow blank
 
 ionic serve --devapp
 
-
-
 ## Install moment and precise-range-plugin
 npm install moment --save
-npm install moment-precise-range-plugin --save
-npm install --save-dev @types/moment-precise-range-plugin
 
+npm install moment-precise-range-plugin --save
+
+npm install --save @types/moment-precise-range-plugin
+
+## Install pouchDB
+
+npm install pouchdb --save
 
 ## Possible Icons
-freebsd-devil,no-smoking,wine,jet,heart-dislike,leaf,nuclear,planet,pulse,redo,rocket,speedometer,sad,happy,thumbs-down,thunderstorm,undo,flower
+freebsd-devil, no-smoking, wine, jet, heart-dislike, leaf, nuclear, planet, pulse, redo, rocket, speedometer, sad, happy, thumbs-down, thunderstorm, undo, flower
