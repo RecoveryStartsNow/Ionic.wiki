@@ -27,5 +27,12 @@ npm install --save @types/moment-precise-range-plugin
 
 npm install pouchdb --save
 
+## Install Social Sharing
+
+ionic cordova plugin add cordova-plugin-x-socialsharing
+
+npm install @ionic-native/social-sharing
+
+
 ## Possible Icons
 freebsd-devil, no-smoking, wine, jet, heart-dislike, leaf, nuclear, planet, pulse, redo, rocket, speedometer, sad, happy, thumbs-down, thunderstorm, undo, flower
