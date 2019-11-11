@@ -2,6 +2,9 @@
 
 ## Useful commands
 
+if you change resources icons splashscreen etc run
+ionic cordova resources
+
 ionic cordova build android --prod --release
 
 ionic generate service services/sobriety-calculation
