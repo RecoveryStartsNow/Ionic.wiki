@@ -36,6 +36,31 @@ ionic cordova plugin add cordova-plugin-x-socialsharing
 
 npm install @ionic-native/social-sharing
 
+## Install cordova-build-increment
+this provides a build hook to automatically increment the verion number in config.xml
+
+npm install cordova-build-increment
+
+then update ionic.config.json to 
+
+`{`
+  `"name": "RecoveryStartsNow",`
+  `"integrations": {`
+    `"cordova": {}`
+  `},`
+  `"type": "angular",`
+  `"hooks": {`
+    `"build:before": "./scripts/build-before.js"`
+  `}`
+`}`
+
+and when building use
+
+ionic cordova build android --aot --debug --verbose --no-platform-inc --no-inc
+
+or
+
+ionic cordova build android --prod --release --no-platform-inc --inc-version
 
 ## Possible Icons
 freebsd-devil, no-smoking, wine, jet, heart-dislike, leaf, nuclear, planet, pulse, redo, rocket, speedometer, sad, happy, thumbs-down, thunderstorm, undo, flower
