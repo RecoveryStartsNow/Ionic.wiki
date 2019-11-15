@@ -66,4 +66,4 @@ ionic cordova build android --prod --release --no-platform-inc --inc-version
 freebsd-devil, no-smoking, wine, jet, heart-dislike, leaf, nuclear, planet, pulse, redo, rocket, speedometer, sad, happy, thumbs-down, thunderstorm, undo, flower
 
 ## Custom Icons
-<ion-icon src="/path/to/icon.svg"><ion-icon>
+`<ion-icon src="/path/to/icon.svg"><ion-icon>`
