@@ -19,6 +19,8 @@ ionic start RecoveryStartsNow blank
 
 ionic serve --devapp
 
+git clone https://github.com/RecoveryStartsNow/RecoveryStartsNow
+
 ## Install moment and precise-range-plugin
 npm install moment --save
 
