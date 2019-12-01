@@ -64,6 +64,20 @@ or
 
 ionic cordova build android --prod --release --no-platform-inc --inc-version
 
+## Other used plugins
+
+ionic cordova plugin add cordova-plugin-admob-free
+
+npm install @ionic-native/admob-free
+
+ionic cordova plugin add cordova-plugin-tts
+
+npm install @ionic-native/text-to-speech
+
+npm install marked
+
+npm install dompurify
+
 ## Possible Icons
 freebsd-devil, no-smoking, wine, jet, heart-dislike, leaf, nuclear, planet, pulse, redo, rocket, speedometer, sad, happy, thumbs-down, thunderstorm, undo, flower
 
